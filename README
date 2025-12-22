@@ -1,0 +1,10 @@
+livetop: live time of pulse. measure Time Of Pulse TOP in real time
+
+uses DI482, single module has low enough data rate to handle in real time.
+
+The RT aspect is critical to allow LONG durations > local DRAM and fast response
+aka no post-processing
+
+
+
+
