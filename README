@@ -1,4 +1,4 @@
-livetop: live time of pulse. measure Time Of Pulse TOP in real time
+dio2stl: converts time-series stream of DI32 to binary SAMPLE/STATE pairs, with a corresponding large reduction in rate assuming the rate of state change is relatively low.
 
 uses DI482, single module has low enough data rate to handle in real time.
 
