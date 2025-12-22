@@ -7,5 +7,5 @@ if [ -e /mnt/local/sysconfig/dio2stl.conf ]; then
 	source /mnt/local/sysconfig/dio2stl.conf
 fi
 
-nc localhost 4210 | dio2stl -
+nc localhost 4210 | dio_raw2stl -
 
