@@ -1,5 +1,5 @@
 #!/bin/bash
-# live_top : live (unrestricted) Time Of Pulse
+# dio2stl : converts time-series stream of DI32 to binary SAMPLE/STATE pairs, with a corresponding large reduction in rate assuming the rate of state change is relatively low.
 DC=$(date +%y%m%d%H%M)
 SEQ=99
 PKG=custom_dio2stl
@@ -17,7 +17,7 @@ cat - <<EOF >opkg/usr/local/init/${PKG}.init
 #!/bin/sh
 
 cat - > /etc/inetd.${PKG}.conf <<EOF2
-53998 stream tcp nowait root dio2stl dio2stl dummy
+53998 stream tcp nowait root run_dio2stl run_dio2stl dummy
 EOF2
 inetd /etc/inetd.${PKG}.conf
 EOF
